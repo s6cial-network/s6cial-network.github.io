@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T12:46:02Z",
+ "generated_at": "2026-12-01T12:51:01Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -11,7 +11,7 @@
   "test_pc": {
    "label": "Real fps in heavy scenes",
    "value": "16 to 21",
-   "note": "RTX 5070 Ti 16 GB, depending on the build"
+   "note": "RTX 5070 Ti 16 GB at 16:9, depending on the build. Lower at ultrawide."
   },
   "goal": {
    "label": "Goal",
@@ -63,21 +63,21 @@
    "name": "Story",
    "state": "started",
    "state_label": "Started",
-   "note": "The game plays from a save. Our team test save starts at 70%, at the mission Company Cars, so every tester begins in the same place. How far runs get through the story isn't measured yet."
+   "note": "Our team test save starts at 70%, at the mission Company Cars, so every tester begins in the same place. How far runs get through the story isn't measured yet."
   },
   {
    "id": "rendering",
    "name": "Rendering",
    "state": "progress",
    "state_label": "In progress",
-   "note": "Ray traced shadows, light and reflections, DLSS and 2x frame generation work. The classic build has the real 21:9 wide picture. Still missing: heat haze and some water light on NVIDIA cards. Our aim is a better picture than the console."
+   "note": "Ray traced shadows, light and reflections, DLSS and 2x frame generation work. The classic build has the real 21:9 wide picture. Still missing: heat haze and some water light on NVIDIA cards."
   },
   {
    "id": "performance",
    "name": "Performance",
    "state": "progress",
    "state_label": "In progress",
-   "note": "On the test PC (RTX 5070 Ti 16 GB) in heavy scenes: 20 to 21 real fps on the classic build, 16 to 17 on the S6cial Network build at 16:9. The target is 30 real, held steady, for 60 shown with 2x frame gen.",
+   "note": "On the test PC (RTX 5070 Ti 16 GB) in heavy scenes: 20 to 21 real fps on the classic build, 16 to 17 on the S6cial Network build at 16:9. Its scaled up wide picture ran about 10 to 12, over the card's memory. The target is 30 real, held steady, for 60 shown with 2x frame gen.",
    "meter": {
     "value": 21,
     "max": 30,
@@ -99,7 +99,7 @@
    "points": [
     "A steady 60 fps at ultrawide with 2x frame generation and ray tracing on, with no stutter.",
     "Fewer crashes: no failed starts and no graphics card dropouts.",
-    "Where we are: 16 to 21 real fps in heavy scenes on an RTX 5070 Ti, depending on the build. Community test reports are how we measure it."
+    "Where we are: 16 to 21 real fps in heavy scenes on an RTX 5070 Ti at 16:9, depending on the build. Community test reports are how we measure it."
    ]
   },
   {
@@ -199,9 +199,7 @@
     "card": "RTX 5070 Ti 16 GB",
     "reports": 0,
     "crashes": 1,
-    "screens": [
-     "2194x1234"
-    ],
+    "screens": [],
     "builds": [
      "S6cial Network"
     ],
