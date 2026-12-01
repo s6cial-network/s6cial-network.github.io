@@ -1,0 +1,230 @@
+{
+ "generated_at": "2026-12-01T12:43:52Z",
+ "project": {
+  "name": "S6cial Network",
+  "tagline": "Our own PC build, tracked in the open.",
+  "about": "S6cial Network is a community PC build on top of VIctory-NVIDIA, the open source runtime. It runs your own game_scarlett_master.exe copy. This page shows where the build stands, what comes next, and what our testers measure."
+ },
+ "headline": {
+  "stage": "In the world and playable",
+  "stage_note": "You control your character in the city, with ray tracing on. Sessions of half an hour and more. Crashes still happen.",
+  "test_pc": {
+   "label": "Real fps in heavy scenes",
+   "value": "16 to 21",
+   "note": "RTX 5070 Ti 16 GB, depending on the build"
+  },
+  "goal": {
+   "label": "Goal",
+   "value": "60 fps",
+   "note": "Ultrawide, 2x frame gen, ray tracing on, no stutter"
+  }
+ },
+ "ladder": [
+  {
+   "id": "groundwork",
+   "name": "Groundwork",
+   "state": "done",
+   "note": "Built on VIctory-NVIDIA, the open source runtime (GPL-3.0), with our fixes on top."
+  },
+  {
+   "id": "exe",
+   "name": "The exe runs",
+   "state": "done",
+   "note": "It runs your own game_scarlett_master.exe copy."
+  },
+  {
+   "id": "frame",
+   "name": "First frame",
+   "state": "done",
+   "note": "The game draws its picture on a PC graphics card."
+  },
+  {
+   "id": "menu",
+   "name": "Main menu",
+   "state": "done",
+   "note": "Menus work with a controller, and with the mouse in our build."
+  },
+  {
+   "id": "world",
+   "name": "In the world",
+   "state": "done",
+   "note": "Out in the city with ray tracing, DLSS and frame generation."
+  },
+  {
+   "id": "playable",
+   "name": "Playable",
+   "state": "done",
+   "note": "You control your character with a controller or mouse and keyboard. Sessions of half an hour and more."
+  }
+ ],
+ "tracks": [
+  {
+   "id": "story",
+   "name": "Story",
+   "state": "started",
+   "state_label": "Started",
+   "note": "The game plays from a save. Our team test save starts at 70%, at the mission Company Cars, so every tester begins in the same place. How far runs get through the story isn't measured yet."
+  },
+  {
+   "id": "rendering",
+   "name": "Rendering",
+   "state": "progress",
+   "state_label": "In progress",
+   "note": "Ray traced shadows, light and reflections, DLSS and 2x frame generation work. The classic build has the real 21:9 wide picture. Still missing: heat haze and some water light on NVIDIA cards. Our aim is a better picture than the console."
+  },
+  {
+   "id": "performance",
+   "name": "Performance",
+   "state": "progress",
+   "state_label": "In progress",
+   "note": "On the test PC (RTX 5070 Ti 16 GB) in heavy scenes: 20 to 21 real fps on the classic build, 16 to 17 on the S6cial Network build at 16:9. The target is 30 real, held steady, for 60 shown with 2x frame gen.",
+   "meter": {
+    "value": 21,
+    "max": 30,
+    "label": "Best real fps in heavy scenes, against the 30 we need"
+   }
+  },
+  {
+   "id": "stability",
+   "name": "Stability",
+   "state": "progress",
+   "state_label": "In progress",
+   "note": "Sessions of half an hour and more. Crashes still happen: a start can fail now and then, and the graphics card can drop out. The S6cial Network build fixes the card timeout that ended sessions when entering a scene."
+  }
+ ],
+ "roadmap": [
+  {
+   "when": "Now",
+   "title": "The best build of the game",
+   "points": [
+    "A steady 60 fps at ultrawide with 2x frame generation and ray tracing on, with no stutter.",
+    "Fewer crashes: no failed starts and no graphics card dropouts.",
+    "Where we are: 16 to 21 real fps in heavy scenes on an RTX 5070 Ti, depending on the build. Community test reports are how we measure it."
+   ]
+  },
+  {
+   "when": "Next",
+   "title": "Co-op campaign",
+   "points": [
+    "Play the story together with friends. Ideas and research happen in our community."
+   ]
+  },
+  {
+   "when": "Then",
+   "title": "GTA V style lifestyle online",
+   "points": [
+    "The city online with other players, GTA V style."
+   ]
+  },
+  {
+   "when": "Along the way",
+   "title": "Mac, Linux and a launcher that keeps up",
+   "points": [
+    "Mac and Linux: we're looking for devs. Say hi in the community.",
+    "The launcher updates itself, and every new build is announced in the community."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "id": "community",
+   "name": "Join the community",
+   "url": "https://fluxer.com/invite/vzG9Hsvi",
+   "note": "Our Fluxer server. Testers and devs get build access here."
+  },
+  {
+   "id": "victory",
+   "name": "VIctory-NVIDIA",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "note": "The open source runtime we build on, by trustno1-coder and contributors."
+  },
+  {
+   "id": "ps5",
+   "name": "Our PS5 launcher",
+   "url": "https://github.com/voidharbor/gta6-unlocked",
+   "note": "Open source. Plays the copy you own on your PS5 on your Windows PC."
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube: HazyBridgeTV",
+   "url": "https://www.youtube.com/@HazyBridgeTV",
+   "note": "Streams and clips of the build."
+  }
+ ],
+ "status_edited": "2026-12-01",
+ "releases": [
+  {
+   "tag": "s6cial-network-2026-12-01",
+   "name": "S6cial Network build 2026-12-01",
+   "date": "2026-12-01T09:52:19Z",
+   "summary": "Our own build: the runtime's newest code with our fixes, the F1 menu and F3 stats panel in our look, the mouse in the map and menus, and the fix for card timeouts when entering a scene. The launcher updates itself and writes a report after each session.",
+   "latest": true,
+   "prerelease": false
+  },
+  {
+   "tag": "build-2026-12-01-launcher",
+   "name": "Ultrawide build 2026-12-01: launcher",
+   "date": "2026-12-01T08:14:54Z",
+   "summary": "The classic build with a launcher window: guided setup, settings that fit your PC and a shader preload button. Faster today, and it has the real wide picture.",
+   "latest": false,
+   "prerelease": false
+  },
+  {
+   "tag": "build-2026-12-01-safe-start",
+   "name": "Ultrawide build 2026-12-01: checks your PC first",
+   "date": "2026-12-01T06:24:00Z",
+   "summary": "Adds a start file that checks your graphics card, Windows and screen first, then picks settings that fit.",
+   "latest": false,
+   "prerelease": false
+  },
+  {
+   "tag": "build-2026-11-30-ultrawide",
+   "name": "Ultrawide build 2026-11-30",
+   "date": "2026-12-01T03:21:35Z",
+   "summary": "Our first team build: ultrawide options with hardware ray tracing, DLSS and 2x frame generation.",
+   "latest": false,
+   "prerelease": false
+  }
+ ],
+ "community": {
+  "members": 32,
+  "online": 10
+ },
+ "tests": {
+  "performance_reports": 0,
+  "crash_reports": 1,
+  "cards": 1,
+  "by_card": [
+   {
+    "card": "RTX 5070 Ti 16 GB",
+    "reports": 0,
+    "crashes": 1,
+    "screens": [
+     "2194x1234"
+    ],
+    "builds": [
+     "S6cial Network"
+    ],
+    "settings": "DLSS performance, FG 2x, RT on",
+    "real_fps": null,
+    "real_fps_median": null,
+    "fg_fps": null,
+    "longest_minutes": null,
+    "crash_causes": [
+     {
+      "cause": "card dropped out",
+      "count": 1
+     }
+    ]
+   }
+  ]
+ },
+ "sources_ok": {
+  "releases": true,
+  "community": true,
+  "tests": true
+ },
+ "community_links": {
+  "invite": "https://fluxer.com/invite/vzG9Hsvi"
+ }
+}

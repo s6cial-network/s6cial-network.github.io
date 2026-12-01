@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S6cial Network Build Tracker</title>
+<meta name="description" content="Live status of the S6cial Network PC build: milestones, roadmap, latest builds and community test results. Updates every 30 minutes.">
+<meta name="theme-color" content="#050b22">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://s6cial-network.github.io/">
+<meta property="og:title" content="S6cial Network Build Tracker">
+<meta property="og:description" content="Where our PC build stands, what comes next and what our testers measure. Co-op campaign next, lifestyle online after.">
+<meta property="og:image" content="https://s6cial-network.github.io/assets/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="S6cial Network build tracker logo over a neon night coastline">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://s6cial-network.github.io/assets/social-card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#status">Skip to the status</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="S6cial Network build tracker, back to top">
+      <img src="assets/logo-lockup-720.webp" width="720" height="200" alt="S6cial Network build tracker">
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#milestones">Milestones</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#builds">Builds</a>
+      <a href="#tests">Tests</a>
+      <a href="#links">Links</a>
+    </nav>
+    <a class="btn btn-sm" data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <picture class="hero-art">
+      <source srcset="assets/hero.webp" type="image/webp">
+      <img src="assets/hero.jpg" width="1536" height="1024" alt="" fetchpriority="high">
+    </picture>
+    <div class="wrap hero-in">
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live build tracker</p>
+      <h1 id="hero-title"><img class="hero-mark" src="assets/mark-128.webp" width="102" height="128" alt=""> S6cial Network</h1>
+      <p class="lead" data-text="project.tagline">Our own PC build, tracked in the open.</p>
+      <p class="about" data-text="project.about">S6cial Network is a community PC build on top of VIctory-NVIDIA, the open source runtime. It runs your own game_scarlett_master.exe copy.</p>
+      <div class="cta">
+        <a class="btn" data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join the community</a>
+        <a class="btn btn-ghost" href="#roadmap">See the roadmap</a>
+      </div>
+      <p class="updated" id="updated">Loading the latest data</p>
+    </div>
+  </section>
+
+  <section id="status" class="band" aria-labelledby="status-title">
+    <div class="wrap">
+      <h2 id="status-title" class="kicker">At a glance</h2>
+      <div class="tiles" id="tiles">
+        <div class="tile skeleton"></div><div class="tile skeleton"></div><div class="tile skeleton"></div><div class="tile skeleton"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="milestones" class="band band-alt" aria-labelledby="ms-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="ms-title">Milestones</h2>
+        <p class="sub">First the ladder every PC effort has to climb. Then four tracks that never really finish.</p>
+      </div>
+      <ol class="ladder" id="ladder"></ol>
+      <div class="tracks" id="tracks"></div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="band" aria-labelledby="rm-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="rm-title">Roadmap</h2>
+        <p class="sub">What we're building, in this order.</p>
+      </div>
+      <ol class="roadmap" id="roadmap-list"></ol>
+    </div>
+  </section>
+
+  <section id="builds" class="band band-alt" aria-labelledby="b-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="b-title">Latest builds</h2>
+        <p class="sub">Builds are shared with the team only. <a data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join the community to get access.</a></p>
+      </div>
+      <ul class="releases" id="releases"></ul>
+    </div>
+  </section>
+
+  <section id="tests" class="band" aria-labelledby="t-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="t-title">Community test results</h2>
+        <p class="sub">Straight from the reports members post in our #performance-reports channel, grouped by graphics card. Names are never shown, and a report posted twice counts once.</p>
+      </div>
+      <div class="test-sum" id="test-sum"></div>
+      <div class="table-wrap" id="test-table"></div>
+      <p class="fine">Real fps is what the game itself draws each second. Frame gen fps is what you see with frame generation on. A crash report counts the run, not its fps.</p>
+    </div>
+  </section>
+
+  <section id="links" class="band band-alt" aria-labelledby="l-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="l-title">Links</h2>
+      </div>
+      <div class="links" id="link-list"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="assets/mark-128.webp" width="51" height="64" alt="">
+    <div>
+      <p>Unofficial community project. Not affiliated with or endorsed by any game publisher. It runs your own game_scarlett_master.exe copy.</p>
+      <p>Built on <a href="https://github.com/trustno1-coder/VIctory-NVIDIA" rel="noopener">VIctory-NVIDIA</a> by trustno1-coder and contributors (GPL-3.0). This page refreshes itself, and its data is rebuilt every 30 minutes.</p>
+    </div>
+  </div>
+</footer>
+
+<noscript><p class="noscript">This tracker needs JavaScript to show live data. The raw data is in <a href="data.json">data.json</a>.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
