@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:07:02Z",
+ "generated_at": "2026-12-01T17:37:03Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -200,8 +200,8 @@
   }
  ],
  "community": {
-  "members": 49,
-  "online": 20
+  "members": 56,
+  "online": 17
  },
  "tests": {
   "performance_reports": 1,
@@ -250,7 +250,7 @@
  "sources_ok": {
   "releases": true,
   "community": true,
-  "tests": false
+  "tests": true
  },
  "community_links": {
   "invite": "https://fluxer.com/invite/vzG9Hsvi"
