@@ -131,13 +131,20 @@
 
   function renderReleases() {
     var rels = data.releases || [];
+    var top = rels.filter(function (r) { return r.latest; })[0] || rels[0];
+    var dl = document.getElementById("dl-latest");
+    if (dl && top && (top.zip || top.page)) dl.href = top.zip || top.page;
     if (!rels.length) { fill("releases", [h("li", { class: "empty", text: "No builds listed yet." })]); return; }
     fill("releases", rels.map(function (r) {
       return h("li", { class: "rel" + (r.latest ? " latest" : "") }, [
         h("time", { datetime: r.date, text: fmtDate(r.date) }),
         h("div", null, [
           h("h3", null, [r.name, r.latest ? h("span", { class: "badge", text: "Latest" }) : null]),
-          h("p", { text: r.summary })
+          h("p", { text: r.summary }),
+          (r.zip || r.page) ? h("p", { class: "dl" }, [
+            r.zip ? h("a", { class: "btn btn-sm", href: r.zip, rel: "noopener", text: "Download the zip" }) : null,
+            r.page ? h("a", { class: "btn btn-sm btn-ghost", href: r.page, rel: "noopener", text: "Release notes" }) : null
+          ]) : null
         ])
       ]);
     }));

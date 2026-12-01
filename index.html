@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#status">Skip to the status</a>
@@ -57,6 +57,7 @@
       <p class="about" data-text="project.about">S6cial Network is a community PC build on top of VIctory-NVIDIA, the open source runtime. It runs your own game_scarlett_master.exe copy.</p>
       <div class="cta">
         <a class="btn" data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join the community</a>
+        <a class="btn btn-ghost" id="dl-latest" href="https://github.com/s6cial-network/s6cial-network/releases/latest" rel="noopener">Download the latest build</a>
         <a class="btn btn-ghost" href="#roadmap">See the roadmap</a>
       </div>
       <p class="updated" id="updated">Loading the latest data</p>
@@ -116,7 +117,7 @@
     <div class="wrap">
       <div class="head">
         <h2 id="b-title">Latest builds</h2>
-        <p class="sub">Builds are shared with the team only. <a data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join the community to get access.</a></p>
+        <p class="sub">The download buttons go straight to the zip on GitHub. The repo is private, so sign in to GitHub with the account we invited first, or the link shows a 404 page. No access yet? <a data-invite href="https://fluxer.com/invite/vzG9Hsvi" rel="noopener">Join the community</a> and post your GitHub name in #get-access.</p>
       </div>
       <ul class="releases" id="releases"></ul>
     </div>
@@ -155,6 +156,6 @@
 </footer>
 
 <noscript><p class="noscript">This tracker needs JavaScript to show live data. The raw data is in <a href="data.json">data.json</a>.</p></noscript>
-<script src="app.js" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>
