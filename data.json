@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:00:00Z",
+ "generated_at": "2026-12-01T16:30:17Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -117,6 +117,13 @@
    ]
   },
   {
+   "when": "Also exploring",
+   "title": "The PS5 version",
+   "points": [
+    "Getting a dump of your own PS5 copy running on PC. The PS5 is built a lot like the PS4, and PS4 games already run on PC through open source projects, so there's public know-how to build on."
+   ]
+  },
+  {
    "when": "Along the way",
    "title": "Mac, Linux and a launcher that keeps up",
    "points": [
@@ -193,8 +200,8 @@
   }
  ],
  "community": {
-  "members": 38,
-  "online": 13
+  "members": 40,
+  "online": 14
  },
  "tests": {
   "performance_reports": 1,
