@@ -267,3 +267,6 @@ td .muted, .muted { color: var(--muted); font-weight: 400; font-family: var(--bo
 
 /* release download buttons */
 .rel .dl { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+
+.access-note { margin: 12px 0 0; font-size: 0.9rem; color: var(--ink, #f3f6ff); }
+.access-note a { color: var(--cyan, #02f5d8); font-weight: 600; }
