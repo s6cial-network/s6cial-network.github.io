@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T12:51:01Z",
+ "generated_at": "2026-12-01T14:07:01Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -187,8 +187,8 @@
   }
  ],
  "community": {
-  "members": 32,
-  "online": 11
+  "members": 34,
+  "online": 13
  },
  "tests": {
   "performance_reports": 0,
