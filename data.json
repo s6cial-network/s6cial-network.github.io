@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:07:01Z",
+ "generated_at": "2026-12-01T14:37:01Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -187,14 +187,31 @@
   }
  ],
  "community": {
-  "members": 34,
+  "members": 35,
   "online": 13
  },
  "tests": {
-  "performance_reports": 0,
+  "performance_reports": 1,
   "crash_reports": 1,
-  "cards": 1,
+  "cards": 2,
   "by_card": [
+   {
+    "card": "RTX 2080 Ti 11 GB",
+    "reports": 1,
+    "crashes": 0,
+    "screens": [
+     "1920x1080"
+    ],
+    "builds": [
+     "S6cial Network"
+    ],
+    "settings": "DLSS performance, FG off, RT off",
+    "real_fps": null,
+    "real_fps_median": null,
+    "fg_fps": null,
+    "longest_minutes": 3,
+    "crash_causes": []
+   },
    {
     "card": "RTX 5070 Ti 16 GB",
     "reports": 0,
