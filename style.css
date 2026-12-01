@@ -79,7 +79,7 @@ a:hover { color: var(--ink); }
   -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
           mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
 }
-.hero-in { position: relative; padding: 72px 0 80px; }
+.hero-in { position: relative; z-index: 2; padding: 72px 0 80px; }
 .hero-in > * { max-width: 580px; }
 .hero-in > h1 { max-width: none; white-space: nowrap; }
 .eyebrow {
