@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:37:02Z",
+ "generated_at": "2026-12-01T16:00:00Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -24,7 +24,7 @@
    "id": "groundwork",
    "name": "Groundwork",
    "state": "done",
-   "note": "Built on VIctory-NVIDIA, the open source runtime (GPL-3.0), with our fixes on top."
+   "note": "Built on VIctory-NVIDIA, the open source runtime (GPL-3.0), with our fixes on top. Our changes are public."
   },
   {
    "id": "exe",
@@ -133,6 +133,12 @@
    "note": "Our Fluxer server. Testers and devs get build access here."
   },
   {
+   "id": "source",
+   "name": "Our source code",
+   "url": "https://github.com/s6cial-network-src/s6cial-network",
+   "note": "Every change we make, public, as one patch on top of VIctory-NVIDIA. GPL-3.0."
+  },
+  {
    "id": "victory",
    "name": "VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
@@ -187,8 +193,8 @@
   }
  ],
  "community": {
-  "members": 36,
-  "online": 10
+  "members": 38,
+  "online": 13
  },
  "tests": {
   "performance_reports": 1,
