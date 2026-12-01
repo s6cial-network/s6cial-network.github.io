@@ -256,3 +256,11 @@ td .muted, .muted { color: var(--muted); font-weight: 400; font-family: var(--bo
   .ladder .dot { margin: 0; grid-row: span 2; }
   .ladder .note { margin-top: 2px; }
 }
+
+/* videos */
+.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.video { margin: 0; background: var(--panel, #0c1438); border: 1px solid var(--panel-line, #1d2a5c); border-radius: 14px; overflow: hidden; }
+.video video { display: block; width: 100%; aspect-ratio: 43 / 18; background: #010725; }
+.video figcaption { padding: 14px 16px 16px; font-size: 0.92rem; line-height: 1.5; color: var(--muted, #aab3d6); }
+.video figcaption strong { display: block; color: var(--ink, #f3f6ff); font-size: 1rem; margin-bottom: 4px; }
+@media (max-width: 900px) { .videos { grid-template-columns: 1fr; } }

@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#status">Skip to the status</a>
@@ -33,6 +33,7 @@
       <img src="assets/logo-lockup-720.webp" width="720" height="200" alt="S6cial Network build tracker">
     </a>
     <nav class="nav" aria-label="Sections">
+      <a href="#videos">Videos</a>
       <a href="#milestones">Milestones</a>
       <a href="#roadmap">Roadmap</a>
       <a href="#builds">Builds</a>
@@ -71,7 +72,26 @@
     </div>
   </section>
 
-  <section id="milestones" class="band band-alt" aria-labelledby="ms-title">
+  <section id="videos" class="band band-alt" aria-labelledby="v-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="v-title">Videos</h2>
+        <p class="sub">Recorded on the test PC (RTX 5070 Ti 16 GB), December 1, 2026. Mod menu money is blurred.</p>
+      </div>
+      <div class="videos">
+        <figure class="video">
+          <video controls preload="metadata" playsinline poster="assets/video/launcher-to-game.jpg" src="assets/video/launcher-to-game.mp4"></video>
+          <figcaption><strong>From our launcher into the game</strong> Our launcher, the mod menu box ticked, then PLAY. The game's own loading screens, about 40 seconds, are cut. Then our stats panel, our F1 settings menu and the F4 mod menu. New build, wide scaled picture in the smaller console mode, DLSS Performance, ray tracing on, 2x frame gen: 17 to 25 real fps, 36 to 50 shown.</figcaption>
+        </figure>
+        <figure class="video">
+          <video controls preload="metadata" playsinline poster="assets/video/map-mouse.jpg" src="assets/video/map-mouse.mp4"></video>
+          <figcaption><strong>The map with the mouse</strong> Panning, zooming and setting a destination with the mouse, then a night drive with the route on the mini map. Played by CorporalCrunch. New build in the smaller console mode, so the picture is softer. The stats panel reads 14 to 32 fps.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="milestones" class="band" aria-labelledby="ms-title">
     <div class="wrap">
       <div class="head">
         <h2 id="ms-title">Milestones</h2>
@@ -82,7 +102,7 @@
     </div>
   </section>
 
-  <section id="roadmap" class="band" aria-labelledby="rm-title">
+  <section id="roadmap" class="band band-alt" aria-labelledby="rm-title">
     <div class="wrap">
       <div class="head">
         <h2 id="rm-title">Roadmap</h2>
@@ -92,7 +112,7 @@
     </div>
   </section>
 
-  <section id="builds" class="band band-alt" aria-labelledby="b-title">
+  <section id="builds" class="band" aria-labelledby="b-title">
     <div class="wrap">
       <div class="head">
         <h2 id="b-title">Latest builds</h2>
@@ -102,7 +122,7 @@
     </div>
   </section>
 
-  <section id="tests" class="band" aria-labelledby="t-title">
+  <section id="tests" class="band band-alt" aria-labelledby="t-title">
     <div class="wrap">
       <div class="head">
         <h2 id="t-title">Community test results</h2>
@@ -114,7 +134,7 @@
     </div>
   </section>
 
-  <section id="links" class="band band-alt" aria-labelledby="l-title">
+  <section id="links" class="band" aria-labelledby="l-title">
     <div class="wrap">
       <div class="head">
         <h2 id="l-title">Links</h2>
