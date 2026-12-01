@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:07:02Z",
+ "generated_at": "2026-12-01T19:37:03Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -212,9 +212,9 @@
   "online": 20
  },
  "tests": {
-  "performance_reports": 2,
+  "performance_reports": 3,
   "crash_reports": 1,
-  "cards": 3,
+  "cards": 4,
   "by_card": [
    {
     "card": "RTX 5070 12 GB",
@@ -244,6 +244,23 @@
      "S6cial Network"
     ],
     "settings": "DLSS performance, FG off, RT off",
+    "real_fps": null,
+    "real_fps_median": null,
+    "fg_fps": null,
+    "longest_minutes": 3,
+    "crash_causes": []
+   },
+   {
+    "card": "RTX 4060 8 GB",
+    "reports": 1,
+    "crashes": 0,
+    "screens": [
+     "1920x1080"
+    ],
+    "builds": [
+     "S6cial Network"
+    ],
+    "settings": "DLSS performance, FG 2x, RT off",
     "real_fps": null,
     "real_fps_median": null,
     "fg_fps": null,
