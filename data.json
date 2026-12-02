@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:42:45Z",
+ "generated_at": "2026-12-02T21:44:25Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -11,7 +11,7 @@
   "test_pc": {
    "label": "Real fps on an RTX 4090",
    "value": "30 to 40",
-   "note": "A tester's RTX 4090 24 GB at 1440p with ray tracing off, peaks of 42. About 55 to 75 shown with 2x frame gen. The RTX 5070 Ti test PC: 16 to 21 at 16:9."
+   "note": "Tester's PC, 1440p, ray tracing off. About 55 to 75 shown with 2x frame gen."
   },
   "goal": {
    "label": "Goal",
@@ -239,7 +239,7 @@
  ],
  "community": {
   "members": 113,
-  "online": 28
+  "online": 29
  },
  "tests": {
   "performance_reports": 9,
@@ -256,7 +256,7 @@
     "builds": [
      "S6cial Network"
     ],
-    "settings": "DLSS quality, FG 2x, RT on",
+    "settings": "DLSS performance, FG 2x, RT off",
     "real_fps": "25 to 32",
     "real_fps_median": 31.6,
     "fg_fps": null,
