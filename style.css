@@ -264,6 +264,14 @@ td .muted, .muted { color: var(--muted); font-weight: 400; font-family: var(--bo
 .video figcaption { padding: 14px 16px 16px; font-size: 0.92rem; line-height: 1.5; color: var(--muted, #aab3d6); }
 .video figcaption strong { display: block; color: var(--ink, #f3f6ff); font-size: 1rem; margin-bottom: 4px; }
 @media (max-width: 900px) { .videos { grid-template-columns: 1fr; } }
+.videos-one { grid-template-columns: 1fr; }
+.video-wide video { aspect-ratio: 160 / 86; }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.shot { margin: 0; background: var(--panel, #0c1438); border: 1px solid var(--panel-line, #1d2a5c); border-radius: 12px; overflow: hidden; }
+.shot a { display: block; }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 1918 / 1030; object-fit: cover; }
+.shot figcaption { padding: 10px 14px 12px; font-size: 0.88rem; color: var(--muted, #aab3d6); }
+@media (max-width: 600px) { .shots { grid-template-columns: 1fr; } }
 
 /* release download buttons */
 .rel .dl { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }

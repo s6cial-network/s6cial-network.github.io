@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:37:03Z",
+ "generated_at": "2026-12-02T21:42:45Z",
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
@@ -9,9 +9,9 @@
   "stage": "In the world and playable",
   "stage_note": "You control your character in the city, with ray tracing on. Sessions of half an hour and more. Crashes still happen.",
   "test_pc": {
-   "label": "Real fps in heavy scenes",
-   "value": "16 to 21",
-   "note": "RTX 5070 Ti 16 GB at 16:9, depending on the build. Lower at ultrawide."
+   "label": "Real fps on an RTX 4090",
+   "value": "30 to 40",
+   "note": "A tester's RTX 4090 24 GB at 1440p with ray tracing off, peaks of 42. About 55 to 75 shown with 2x frame gen. The RTX 5070 Ti test PC: 16 to 21 at 16:9."
   },
   "goal": {
    "label": "Goal",
@@ -77,11 +77,11 @@
    "name": "Performance",
    "state": "progress",
    "state_label": "In progress",
-   "note": "On the test PC (RTX 5070 Ti 16 GB) in heavy scenes: 20 to 21 real fps on the classic build, 16 to 17 on the S6cial Network build at 16:9. Its scaled up wide picture ran about 10 to 12, over the card's memory. The target is 30 real, held steady, for 60 shown with 2x frame gen.",
+   "note": "On the test PC (RTX 5070 Ti 16 GB) in heavy scenes: 20 to 21 real fps on the classic build, 16 to 17 on the S6cial Network build at 16:9. Its scaled up wide picture ran about 10 to 12, over the card's memory. A tester's RTX 4090 24 GB at 1440p with ray tracing off runs 30 to 40 real fps, with a busy street median of 31.6 over 56 minutes, the first report over 30. With ray tracing on it fell to about 25 with a long freeze in one run, and the card dropped out after 4 minutes in another. The target is 30 real, held steady, for 60 shown with 2x frame gen.",
    "meter": {
     "value": 21,
     "max": 30,
-    "label": "Best real fps in heavy scenes, against the 30 we need"
+    "label": "Best real fps in heavy scenes on the RTX 5070 Ti test PC, against the 30 we need"
    }
   },
   {
@@ -99,7 +99,7 @@
    "points": [
     "A steady 60 fps at ultrawide with 2x frame generation and ray tracing on, with no stutter.",
     "Fewer crashes: no failed starts and no graphics card dropouts.",
-    "Where we are: 16 to 21 real fps in heavy scenes on an RTX 5070 Ti at 16:9, depending on the build. Community test reports are how we measure it."
+    "Where we are: 30 to 40 real fps on a tester's RTX 4090 at 1440p with ray tracing off, and 16 to 21 in heavy scenes on an RTX 5070 Ti at 16:9, depending on the build. Community test reports are how we measure it."
    ]
   },
   {
@@ -164,8 +164,38 @@
    "note": "Streams and clips of the build."
   }
  ],
- "status_edited": "2026-12-01",
+ "status_edited": "2026-12-02",
  "releases": [
+  {
+   "tag": "launcher-easy-invite-20261202",
+   "name": "Launcher with easy lobby invites",
+   "date": "2026-12-02T21:09:12Z",
+   "summary": "Extract the ZIP, open S6cial Network Launcher.cmd, and select Multiplayer.",
+   "latest": false,
+   "prerelease": true,
+   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-easy-invite-20261202",
+   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/launcher-easy-invite-20261202/S6cial-Launcher-and-Multiplayer-Easy-Invite.zip"
+  },
+  {
+   "tag": "launcher-lobby-test-20261202",
+   "name": "Launcher and multiplayer lobby test",
+   "date": "2026-12-02T21:02:54Z",
+   "summary": "Extract the ZIP and open S6cial Network Launcher.cmd.",
+   "latest": false,
+   "prerelease": true,
+   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-lobby-test-20261202",
+   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/launcher-lobby-test-20261202/S6cial-Launcher-and-Multiplayer.zip"
+  },
+  {
+   "tag": "launcher-2026-12-02",
+   "name": "Build 2026-12-02",
+   "date": "2026-12-02T13:32:49Z",
+   "summary": "A new build for the team. Details are in the community.",
+   "latest": false,
+   "prerelease": true,
+   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-2026-12-02",
+   "zip": null
+  },
   {
    "tag": "s6cial-network-2026-12-01",
    "name": "S6cial Network build 2026-12-01",
@@ -174,7 +204,7 @@
    "latest": true,
    "prerelease": false,
    "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/s6cial-network-2026-12-01",
-   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/s6cial-network-2026-12-01/s6cial-network-2026-12-01.zip"
+   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/s6cial-network-2026-12-01/DOWNLOAD-THIS-s6cial-network.zip"
   },
   {
    "tag": "build-2026-12-01-launcher",
@@ -208,35 +238,67 @@
   }
  ],
  "community": {
-  "members": 58,
-  "online": 20
+  "members": 113,
+  "online": 28
  },
  "tests": {
-  "performance_reports": 3,
-  "crash_reports": 1,
-  "cards": 4,
+  "performance_reports": 9,
+  "crash_reports": 11,
+  "cards": 7,
   "by_card": [
    {
-    "card": "RTX 5070 12 GB",
-    "reports": 1,
-    "crashes": 0,
+    "card": "RTX 4090 24 GB",
+    "reports": 3,
+    "crashes": 1,
     "screens": [
      "2560x1440"
     ],
     "builds": [
      "S6cial Network"
     ],
+    "settings": "DLSS quality, FG 2x, RT on",
+    "real_fps": "25 to 32",
+    "real_fps_median": 31.6,
+    "fg_fps": null,
+    "longest_minutes": 56,
+    "crash_causes": [
+     {
+      "cause": "card dropped out",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "card": "RTX 5070 12 GB",
+    "reports": 2,
+    "crashes": 6,
+    "screens": [
+     "2048x1152",
+     "2560x1440"
+    ],
+    "builds": [
+     "S6cial Network"
+    ],
     "settings": "DLSS performance, FG 2x, RT off",
-    "real_fps": "22",
-    "real_fps_median": 22.2,
+    "real_fps": "15 to 22",
+    "real_fps_median": 18.5,
     "fg_fps": null,
     "longest_minutes": 28,
-    "crash_causes": []
+    "crash_causes": [
+     {
+      "cause": "card dropped out",
+      "count": 5
+     },
+     {
+      "cause": "other",
+      "count": 1
+     }
+    ]
    },
    {
     "card": "RTX 2080 Ti 11 GB",
-    "reports": 1,
-    "crashes": 0,
+    "reports": 2,
+    "crashes": 1,
     "screens": [
      "1920x1080"
     ],
@@ -244,11 +306,38 @@
      "S6cial Network"
     ],
     "settings": "DLSS performance, FG off, RT off",
-    "real_fps": null,
-    "real_fps_median": null,
+    "real_fps": "12",
+    "real_fps_median": 11.6,
     "fg_fps": null,
-    "longest_minutes": 3,
-    "crash_causes": []
+    "longest_minutes": 138,
+    "crash_causes": [
+     {
+      "cause": "other",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "card": "RTX 4070 Super 12 GB",
+    "reports": 1,
+    "crashes": 1,
+    "screens": [
+     "2560x1440"
+    ],
+    "builds": [
+     "S6cial Network"
+    ],
+    "settings": "DLSS performance, FG 2x, RT off",
+    "real_fps": "20",
+    "real_fps_median": 20.4,
+    "fg_fps": null,
+    "longest_minutes": 72,
+    "crash_causes": [
+     {
+      "cause": "card dropped out",
+      "count": 1
+     }
+    ]
    },
    {
     "card": "RTX 4060 8 GB",
@@ -266,6 +355,26 @@
     "fg_fps": null,
     "longest_minutes": 3,
     "crash_causes": []
+   },
+   {
+    "card": "RTX 3080 10 GB",
+    "reports": 0,
+    "crashes": 1,
+    "screens": [],
+    "builds": [
+     "Classic"
+    ],
+    "settings": "DLSS performance, FG 2x, RT off",
+    "real_fps": null,
+    "real_fps_median": null,
+    "fg_fps": null,
+    "longest_minutes": null,
+    "crash_causes": [
+     {
+      "cause": "other",
+      "count": 1
+     }
+    ]
    },
    {
     "card": "RTX 5070 Ti 16 GB",
