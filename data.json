@@ -3,7 +3,7 @@
  "project": {
   "name": "S6cial Network",
   "tagline": "Our own PC build, tracked in the open.",
-  "about": "S6cial Network is a community PC build on top of VIctory-NVIDIA, the open source runtime. It runs your own game_scarlett_master.exe copy. This page shows where the build stands, what comes next, and what our testers measure."
+  "about": "S6cial Network is a community Story launcher and runtime for GTA VI on Windows. The launcher guide links the current setup and corresponding source."
  },
  "headline": {
   "stage": "In the world and playable",
@@ -141,15 +141,15 @@
   },
   {
    "id": "source",
-   "name": "Our source code",
-   "url": "https://github.com/s6cial-network-src/s6cial-network",
-   "note": "Every change we make, public, as one patch on top of VIctory-NVIDIA. GPL-3.0."
+   "name": "Current Story source",
+   "url": "https://s6cial-network.github.io/launcher/#source",
+   "note": "Corresponding launcher and runtime source, contributor notices and SHA-256 checksums for this release."
   },
   {
    "id": "victory",
-   "name": "VIctory-NVIDIA",
+   "name": "Earlier runtime source",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "note": "The open source runtime we build on, by trustno1-coder and contributors."
+   "note": "Historical dependency of earlier S6cial Network builds. Current build notices are included with the release."
   },
   {
    "id": "ps5",
@@ -166,6 +166,16 @@
  ],
  "status_edited": "2026-12-02",
  "releases": [
+  {
+   "tag": "launcher-story-20261205-r3.1",
+   "name": "S6cial Network Story for Windows",
+   "date": "2026-12-06T05:18:14Z",
+   "summary": "The Story runtime averaged 37.99 real FPS in a warm 90-second RTX 5070 Ti street test. Six frames took over 100 ms. See the guide for settings, slowest frames and first-load instructions.",
+   "latest": true,
+   "prerelease": false,
+   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-story-20261205-r3.1",
+   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/launcher-story-20261205-r3.1/S6cial-Network-Launcher-Setup.zip"
+  },
   {
    "tag": "launcher-easy-invite-20261202",
    "name": "Launcher with easy lobby invites",
@@ -201,7 +211,7 @@
    "name": "S6cial Network build 2026-12-01",
    "date": "2026-12-01T09:52:19Z",
    "summary": "Our own build: the runtime's newest code with our fixes, the F1 menu and F3 stats panel in our look, the mouse in the map and menus, and the fix for card timeouts when entering a scene. The launcher updates itself and writes a report after each session.",
-   "latest": true,
+   "latest": false,
    "prerelease": false,
    "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/s6cial-network-2026-12-01",
    "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/s6cial-network-2026-12-01/DOWNLOAD-THIS-s6cial-network.zip"

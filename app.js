@@ -52,9 +52,9 @@
     var el = document.getElementById("updated");
     if (!el || !data) return;
     el.textContent = "";
-    el.appendChild(document.createTextNode("Last updated "));
+    el.appendChild(document.createTextNode("Community snapshot updated "));
     el.appendChild(h("b", { text: ago(data.generated_at) }));
-    el.appendChild(document.createTextNode(" (" + fmtDate(data.generated_at, true) + "). Rebuilt every 30 minutes."));
+    el.appendChild(document.createTextNode(" (" + fmtDate(data.generated_at, true) + ")."));
   }
 
   function tile(label, value, unit, note) {
@@ -131,9 +131,6 @@
 
   function renderReleases() {
     var rels = data.releases || [];
-    var top = rels.filter(function (r) { return r.latest; })[0] || rels[0];
-    var dl = document.getElementById("dl-latest");
-    if (dl && top && (top.zip || top.page)) dl.href = top.zip || top.page;
     if (!rels.length) { fill("releases", [h("li", { class: "empty", text: "No builds listed yet." })]); return; }
     fill("releases", rels.map(function (r) {
       return h("li", { class: "rel" + (r.latest ? " latest" : "") }, [
