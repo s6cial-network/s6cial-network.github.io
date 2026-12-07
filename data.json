@@ -167,14 +167,14 @@
  "status_edited": "2026-12-02",
  "releases": [
   {
-   "tag": "launcher-story-20261205-r3.1",
+   "tag": "launcher-story-20261207-r3.2",
    "name": "S6cial Network Story for Windows",
-   "date": "2026-12-06T05:18:14Z",
-   "summary": "The Story runtime averaged 37.99 real FPS in a warm 90-second RTX 5070 Ti street test. Six frames took over 100 ms. See the guide for settings, slowest frames and first-load instructions.",
+   "date": "2026-12-07T22:12:03Z",
+   "summary": "R3.2 removes the square steps along sun shadow edges. Two fixed runs showed clean storefront glass where four release runs had blocks. Frame rate at the matched storefront view was unchanged.",
    "latest": true,
    "prerelease": false,
-   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-story-20261205-r3.1",
-   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/launcher-story-20261205-r3.1/S6cial-Network-Launcher-Setup.zip"
+   "page": "https://github.com/s6cial-network/s6cial-network/releases/tag/launcher-story-20261207-r3.2",
+   "zip": "https://github.com/s6cial-network/s6cial-network/releases/download/launcher-story-20261207-r3.2/S6cial-Network-Launcher-Setup.zip"
   },
   {
    "tag": "launcher-easy-invite-20261202",
